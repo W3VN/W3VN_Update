@@ -1,0 +1,7 @@
+# Dinh dang: nickname|HWID1,HWID2|TenFileModelTrong_war3mapImported (de trong cot 3 neu chua co avatar)
+domi|3BFE-A255-3AF9-0CB9|
+domivn|3BFE-A255-3AF9-0CB9|
+longnt|1122-3344-5566-7788|PlayerAvatar.mdx
+daihiepsi|CCDD-EEFF-0011-2233|PlayerAvatar_DaiHiepSi.mdx
+ÐaiHiëpSî®|CCDD-EEFF-0011-2233|PlayerAvatar_DaiHiepSi.mdx
+hug1.04|4455-6677-8899-AABB|PlayerAvatar_Hug104.mdx
