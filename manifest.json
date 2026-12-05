@@ -1,19 +1,18 @@
 {
-  "launcher_version": "1.0.0",
+  "launcher_version": "1.0.2",
   "launcher_url": "",
   "default_folder": "Warcraft W3VN",
-  "game_core_version": "1.31.1",
+  "game_core_version": "1.31.1.12164",
   "game_core_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN/Game_Core.zip",
   "asset_version": "4.0.0",
   "asset_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN_Asset_4.0/Asset.zip",
-  "asset_index_url": "https://raw.githubusercontent.com/W3VN/W3VN_Update/main/asset_index.txt",
   "background_version": "1.0.0",
   "background_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN_BG_1.0/BackGround.zip",
-  "background_index_url": "https://raw.githubusercontent.com/W3VN/W3VN_Update/main/bg_index.txt",
   "vpn_version": "4.44",
   "vpn_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN_VPN_4.44/SoftEther_VPN_4.44.zip",
   "map_version": "3.7",
   "map_folder": "W3VN_3.7",
   "map_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN_Maps/W3VN_3.7.zip",
+  "auth_registry_url": "https://raw.githubusercontent.com/W3VN/W3VN_Update/main/auth_registry.txt",
   "notice": "Chao mung den voi W3VN - Warcraft III 1.31.1 Melee!"
 }
