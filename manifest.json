@@ -15,6 +15,7 @@
   "map_version": "3.7",
   "map_folder": "W3VN_3.7",
   "map_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN_Maps/W3VN_3.7.zip",
+  "map_keep_versions": "3.7,3.6"
   "auth_registry_url": "https://raw.githubusercontent.com/W3VN/W3VN_Update/main/auth_registry.txt",
   "patch_notes_url": "https://docs.google.com/document/d/1CzWEkjznl1yUC0AysqHuuXrTlB3Cy5Rc/edit",
   "notice": "Chào mừng đến với W3VN — Cộng đồng Warcraft III 1.31.1 Melee Việt Nam!"
