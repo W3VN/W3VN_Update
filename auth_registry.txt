@@ -1,6 +1,6 @@
 # Danh sach nick duoc bao ve chinh chu W3VN (khong chua Token bi mat)
-domi|3BFE-A255-3AF9-0CB9|war3mapImported\PlayerAvatar_DOMI.mdx
-domivn|3BFE-A255-3AF9-0CB9|war3mapImported\PlayerAvatar_DOMI.mdx
-doml|3BFE-A255-3AF9-0CB9|war3mapImported\PlayerAvatar_DOMI.mdx
-domlvn|3BFE-A255-3AF9-0CB9|war3mapImported\PlayerAvatar_DOMI.mdx
+domi|3BFE-A255-3AF9-0CB9|war3mapImported\PlayerAvatarDOMI.mdx
+domivn|3BFE-A255-3AF9-0CB9|war3mapImported\PlayerAvatarDOMI.mdx
+doml|3BFE-A255-3AF9-0CB9|war3mapImported\PlayerAvatarDOMI.mdx
+domlvn|3BFE-A255-3AF9-0CB9|war3mapImported\PlayerAvatarDOMI.mdx
 wetpu|B43D-29AF-0658-F162
