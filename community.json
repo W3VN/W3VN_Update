@@ -1,0 +1,70 @@
+{
+  "event_title": "GIẢI ĐẤU & SỰ KIỆN WARCRAFT III MELEE VIỆT NAM (W3VN)",
+  "event_subtitle": "Cập nhật lịch giải đấu, bảng chia nhánh, sự kiện cộng đồng & tìm kèo giao lưu hàng ngày tại Group Facebook chính thức.",
+  "fb_group_url": "https://www.facebook.com/groups/warcraft3vietnam",
+  "channels": [
+    {
+      "platform": "YouTube",
+      "name": "LeHaoNguyen",
+      "handle": "@LeHaoNguyen",
+      "bio": "Kênh YouTube phát sóng trực tiếp, bình luận & lưu trữ các trận đấu Warcraft III Melee W3VN.",
+      "url": "https://www.youtube.com/@LeHaoNguyen"
+    },
+    {
+      "platform": "YouTube",
+      "name": "VIE Hellraiser",
+      "handle": "@viehellraiser",
+      "bio": "Livestream giải đấu Warcraft III Melee, phân tích chiến thuật & giao lưu cộng đồng W3VN.",
+      "url": "https://www.youtube.com/@viehellraiser"
+    },
+    {
+      "platform": "YouTube",
+      "name": "Animation W3VN",
+      "handle": "@Animation-w3vn",
+      "bio": "Kênh tổng hợp trận đấu, highlight giải đấu và các sự kiện chính thức của cộng đồng W3VN.",
+      "url": "https://www.youtube.com/@Animation-w3vn"
+    },
+    {
+      "platform": "YouTube",
+      "name": "SingleRiderVN",
+      "handle": "@Singleridervn",
+      "bio": "Phát sóng kèo giao hữu, ladder và các vòng đấu hấp dẫn trong hệ thống Warcraft III Melee VN.",
+      "url": "https://www.youtube.com/@Singleridervn"
+    },
+    {
+      "platform": "YouTube",
+      "name": "Thanh Long Nguyen",
+      "handle": "@thanhlongnguyen282",
+      "bio": "Chia sẻ livestream giải đấu, replay chiến thuật và hoạt động Warcraft III Melee Việt Nam.",
+      "url": "https://www.youtube.com/@thanhlongnguyen282"
+    },
+    {
+      "platform": "YouTube",
+      "name": "Tin Tran",
+      "handle": "@tintran8376",
+      "bio": "Livestream các trận đấu giao hữu, phân tích trận đánh & đồng hành cùng giải đấu cộng đồng W3VN.",
+      "url": "https://www.youtube.com/@tintran8376"
+    },
+    {
+      "platform": "YouTube",
+      "name": "Gấu W3VN",
+      "handle": "@Gauw3vn",
+      "bio": "Phát sóng trực tiếp kèo Melee, bình luận giải đấu và chia sẻ khoảnh khắc Warcraft III W3VN.",
+      "url": "https://www.youtube.com/@Gauw3vn"
+    },
+    {
+      "platform": "TikTok",
+      "name": "Warcraft 3 Melee Channel",
+      "handle": "@warcraft3_melee_channel",
+      "bio": "Kênh TikTok trực tiếp các trận đấu kịch tính & clip highlight Warcraft III Melee W3VN.",
+      "url": "https://www.tiktok.com/@warcraft3_melee_channel"
+    },
+    {
+      "platform": "TikTok",
+      "name": "Trương Bảo Đông",
+      "handle": "@truongbaodong",
+      "bio": "Livestream giải đấu W3VN, giao lưu kèo Melee và cập nhật nhanh sự kiện cộng đồng.",
+      "url": "https://www.tiktok.com/@truongbaodong"
+    }
+  ]
+}
