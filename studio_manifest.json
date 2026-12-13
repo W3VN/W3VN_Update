@@ -1,0 +1,8 @@
+{
+  "studio_version": "2.0.0",
+  "studio_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN_Studio/W3VN_Map_Studio.exe",
+  "studio_sha256": "3535CF9F63C7348BE6C4DBD266D8B6009F7846F8F2B3613445F612E1ECC1AEC0",
+  "studio_changelog": "W3VN Map Studio v2.0 — Tiện ích mở rộng (DE→1.31, Auto-Link, Tạo Icon WC3, BLP1 Brightener), Quản lý file Imported, Xác nhận Map Gốc, Tự cập nhật GitHub & Bảo mật Native C + Ed25519.",
+  "force_update": false,
+  "studio_sig": "1da16f23d2b484d8490312bf8858e9e2ed9d32b433400f8c8d84fa128173330a4e1a02e92c15d106ef7f206ba9a313431d2f995a569bf93557666a86b222b701"
+}
