@@ -1,7 +1,7 @@
 {
-  "launcher_version": "1.1.0",
+  "launcher_version": "1.1.1",
   "launcher_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN_Launcher/Launcher_W3VN.exe",
-  "launcher_sha256": "1705EC338BE1A7166FCC7D11ED7DC67B4648491BD957FE0386DFB5F8942E43C0",
+  "launcher_sha256": "099292728FA2A62F731300719BACF1E778B9E6A0D01B2DD232C7D4A486D67677",
   "default_folder": "Warcraft W3VN",
   "game_core_version": "1.31.1.12164",
   "game_core_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN/Game_Core.zip",
@@ -9,6 +9,8 @@
   "asset_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN_Asset_4.0/Asset.zip",
   "ai_version": "1.0.0",
   "ai_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN_AI/AI.zip",
+  "tool_version": "1.0.0",
+  "tool_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN_Tool/Tool.zip",
   "avatar_version": "1.0.0",
   "avatar_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN_Avatar/Avatar.zip",
   "background_version": "1.0.0",
@@ -21,5 +23,5 @@
   "map_keep_versions": "4.0,3.6",
   "auth_registry_url": "https://raw.githubusercontent.com/W3VN/W3VN_Update/main/auth_registry.txt",
   "patch_notes_url": "https://docs.google.com/document/d/1CzWEkjznl1yUC0AysqHuuXrTlB3Cy5Rc/edit",
-  "notice": "Chào mừng đến với W3VN — Cộng đồng Warcraft III 1.31.1 Melee Việt Nam!"
+  "notice": "Chào mừng đến với W3VN — Launcher v1.1.1 đã có Tab HotKey Inventory (WIH + AHT) & Phân tích Replay APM!"
 }
