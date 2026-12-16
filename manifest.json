@@ -6,7 +6,7 @@
   "map_version": "4.0.1",
   "map_folder": "W3VN_4.0b",
   "map_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN_Maps/W3VN_4.0b.zip",
-  "map_keep_versions": "4.0b,3.6",
+  "map_keep_versions": "4.0b",
   "game_core_version": "1.31.1.12164",
   "game_core_url": "https://github.com/W3VN/W3VN_Update/releases/download/W3VN/Game_Core.zip",
   "asset_version": "4.0.2",
